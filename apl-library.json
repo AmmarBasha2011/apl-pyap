@@ -1,20 +1,20 @@
 {
-  "name": "pyap",
-  "package": "pyap",
-  "version": "1.0.0",
-  "title": "مكتبة pyap — مكتبة pyap للغة APL للغة APL",
-  "description": "مكتبة pyap للغة APL. كلمات عربية للغة APL تلف حزمة pyap.",
-  "entry": "pyap_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyap"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyap"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyap"
+ "name": "pyap",
+ "package": "pyap",
+ "version": "1.0.0",
+ "title": "مكتبة pyap للغة APL",
+ "description": "مكتبة pyap للغة APL. كلمات عربية للغة APL تلف حزمة pyap.",
+ "entry": "pyap_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyap"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyap"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyap"
 }
