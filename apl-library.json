@@ -3,7 +3,7 @@
  "package": "pyap",
  "version": "1.0.0",
  "title": "مكتبة pyap للغة APL",
- "description": "مكتبة pyap للغة APL. كلمات عربية للغة APL تلف حزمة pyap.",
+ "description": "استخراج العناوين من النصوص بأسماء عربية: التحليل والتحويل إلى قاموس.",
  "entry": "pyap_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
